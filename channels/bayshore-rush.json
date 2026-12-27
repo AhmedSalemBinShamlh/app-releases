@@ -1,11 +1,11 @@
 {
-  "apk_asset_name": "bayshore-rush-0.247.1-24701-android-arm64.apk",
+  "apk_asset_name": "bayshore-rush-0.248.1-24815-android-arm64.apk",
   "package_id": "com.waslalab.neonapex.bayshore",
-  "release_tag": "bayshore-rush-v0.247.1-24701",
+  "release_tag": "bayshore-rush-v0.248.1-24815",
   "schema_version": 1,
-  "sha256": "780ae52b832370b2d39840f8a08b0f408897623817ea13434a1e8a0bdb8a01f8",
+  "sha256": "c8bbe1d94e3ced844b33c43a338e706db0ea46bbb663d06c3e997bc2a444cad0",
   "signer_sha256": "4e0d366aeda53286f0efc2071f16044025447dae27342658597b8e26815f595e",
   "size_bytes": 99851877,
-  "version_code": 24701,
-  "version_name": "0.247.1"
+  "version_code": 24815,
+  "version_name": "0.248.1"
 }
